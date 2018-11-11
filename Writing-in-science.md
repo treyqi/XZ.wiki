@@ -24,7 +24,7 @@ Due to the fact that, Basically, Draw your attention to the fact that, Indeed, I
 ### Delete words that repeat the meaning of other words 
 *final outcome, red in color, interval of time, add together*
 ### Delete unnecessary adjectives and adverbs.
-*Very, Quite a few,,Many, Long-term, Multiple, A lot, Numerous, Clear (clearly), A large (small) number, Fairly, Various Only, Sort of*
+*Very, Quite a few, Many, Long-term, Multiple, A lot, Numerous, Clear (clearly), A large (small) number, Fairly, Various Only, Sort of*
 ### Replace a phrase with a word.
 
 ***
