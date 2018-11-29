@@ -12,3 +12,5 @@
 Some final notes:
 1. always check the manuscript requirements for the journal of interests.
 2. a few references on writing. Please refer to the video.﻿
+
+** Last page lists good references. **
